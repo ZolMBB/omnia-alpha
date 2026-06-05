@@ -3,20 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Omnia Global Alpha Phase - Secure Your AI Infrastructure Slot</title>
+    <title>Omnia Global Pre-Launch - Institutional AI Agent Infrastructure</title>
     <style>
         :root {
-            --bg-color: #0d0f12;
-            --card-bg: #161a22;
+            --bg-color: #090b0e;
+            --card-bg: #12161f;
             --accent-color: #0866FF;
+            --accent-glow: rgba(8, 102, 255, 0.4);
             --text-primary: #f2f4f7;
-            --text-secondary: #b0b3b8;
+            --text-secondary: #9aa0a6;
             --success-color: #24832C;
             --warning-color: #f9cf00;
         }
 
         body {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             background-color: var(--bg-color);
             color: var(--text-primary);
             margin: 0;
@@ -25,65 +26,170 @@
         }
 
         .container {
-            max-width: 1100px;
+            max-width: 1200px;
             margin: 0 auto;
             padding: 20px;
         }
 
         header {
             text-align: center;
-            padding: 60px 20px;
+            padding: 80px 20px 40px 20px;
+        }
+
+        .brand-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .logo-placeholder {
+            font-weight: 800;
+            font-size: 22px;
+            letter-spacing: 1px;
+            color: var(--text-primary);
+        }
+
+        .logo-placeholder span {
+            color: var(--success-color);
         }
 
         .badge {
-            background-color: rgba(8, 102, 255, 0.2);
+            background-color: rgba(8, 102, 255, 0.15);
             color: var(--accent-color);
-            padding: 6px 16px;
+            padding: 6px 18px;
             border-radius: 255px;
-            font-size: 14px;
-            font-weight: bold;
+            font-size: 13px;
+            font-weight: 700;
             display: inline-block;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
             text-transform: uppercase;
+            border: 1px solid rgba(8, 102, 255, 0.3);
         }
 
         h1 {
-            font-size: 42px;
-            line-height: 1.2;
-            margin-bottom: 20px;
+            font-size: 48px;
+            line-height: 1.15;
+            margin-bottom: 25px;
             font-weight: 800;
+            letter-spacing: -1px;
         }
 
         h1 span {
             color: var(--accent-color);
+            text-shadow: 0 0 20px var(--accent-glow);
         }
 
         .lead {
-            font-size: 18px;
+            font-size: 19px;
             color: var(--text-secondary);
-            max-width: 700px;
+            max-width: 750px;
             margin: 0 auto 40px auto;
         }
 
+        /* Trusted By Section */
+        .trusted-section {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: rgba(18, 22, 31, 0.5);
+            border-radius: 12px;
+            border: 1px solid #1f242e;
+            margin-bottom: 60px;
+        }
+
+        .trusted-title {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .trusted-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            font-weight: 700;
+            color: rgba(242, 244, 247, 0.6);
+            font-size: 18px;
+        }
+
         .promo-banner {
-            background: linear-gradient(135deg, rgba(36, 131, 44, 0.2), rgba(8, 102, 255, 0.2));
+            background: linear-gradient(135deg, rgba(36, 131, 44, 0.15), rgba(8, 102, 255, 0.15));
             border: 1px solid var(--success-color);
             border-radius: 12px;
-            padding: 20px;
+            padding: 25px;
             text-align: center;
-            margin-bottom: 40px;
+            margin-bottom: 60px;
         }
 
         .promo-title {
             color: var(--warning-color);
-            font-weight: bold;
-            font-size: 20px;
-            margin-bottom: 5px;
+            font-weight: 800;
+            font-size: 22px;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
         }
 
+        /* Section Headings */
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+            margin-top: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .section-header p {
+            color: var(--text-secondary);
+            font-size: 16px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Pillars Grid */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+
+        .pillar-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 25px;
+            border: 1px solid #1f242e;
+        }
+
+        .pillar-icon {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: var(--accent-color);
+        }
+
+        .pillar-name {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .pillar-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        /* Packages Grid */
         .grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 30px;
             margin-bottom: 60px;
         }
@@ -91,54 +197,58 @@
         .card {
             background-color: var(--card-bg);
             border-radius: 12px;
-            padding: 30px;
-            border: 1px solid #252728;
-            transition: transform 0.2s;
+            padding: 35px;
+            border: 1px solid #1f242e;
+            position: relative;
+            display: flex;
+            flex-direction: column;
         }
 
         .card:hover {
-            transform: translateY(-5px);
             border-color: var(--accent-color);
+            box-shadow: 0 0 30px rgba(8, 102, 255, 0.1);
         }
 
         .card-title {
             font-size: 24px;
-            font-weight: bold;
+            font-weight: 700;
             margin-bottom: 15px;
         }
 
         .price {
-            font-size: 36px;
+            font-size: 42px;
             font-weight: 800;
             color: var(--accent-color);
-            margin-bottom: 20px;
+            margin-bottom: 25px;
         }
 
         .price span {
-            font-size: 16px;
+            font-size: 15px;
             color: var(--text-secondary);
-            font-weight: normal;
+            font-weight: 400;
         }
 
         .features {
             list-style: none;
             padding: 0;
-            margin: 0 0 30px 0;
+            margin: 0 0 35px 0;
+            flex-grow: 1;
         }
 
         .features li {
-            margin-bottom: 12px;
+            margin-bottom: 14px;
             color: var(--text-secondary);
+            font-size: 15px;
             display: flex;
-            align-items: center;
+            align-items: flex-start;
         }
 
         .features li::before {
             content: "✓";
             color: var(--success-color);
-            font-weight: bold;
-            margin-right: 10px;
-            font-size: 18px;
+            font-weight: 900;
+            margin-right: 12px;
+            font-size: 16px;
         }
 
         .btn {
@@ -146,10 +256,10 @@
             background-color: var(--accent-color);
             color: white;
             text-align: center;
-            padding: 14px 20px;
+            padding: 15px 20px;
             border-radius: 8px;
             text-decoration: none;
-            font-weight: bold;
+            font-weight: 700;
             transition: background-color 0.2s;
         }
 
@@ -157,42 +267,78 @@
             background-color: #0056d1;
         }
 
+        /* Roadmap Section */
+        .roadmap-timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 80px;
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #1f242e;
+        }
+
+        .roadmap-step {
+            border-left: 2px solid var(--accent-color);
+            padding-left: 15px;
+        }
+
+        .step-phase {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent-color);
+            text-transform: uppercase;
+        }
+
+        .step-title {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 5px 0;
+        }
+
+        .step-desc {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        /* FAQ */
         .faq {
             background-color: var(--card-bg);
             border-radius: 12px;
             padding: 40px;
-            margin-bottom: 60px;
-            border: 1px solid #252728;
+            margin-bottom: 80px;
+            border: 1px solid #1f242e;
         }
 
         .faq-title {
             font-size: 28px;
-            font-weight: bold;
-            margin-bottom: 30px;
+            font-weight: 800;
+            margin-bottom: 35px;
             text-align: center;
         }
 
         .faq-item {
-            margin-bottom: 25px;
+            margin-bottom: 30px;
         }
 
         .faq-question {
-            font-weight: bold;
+            font-weight: 700;
             font-size: 18px;
-            margin-bottom: 10px;
-            color: var(--text-primary);
+            margin-bottom: 12px;
         }
 
         .faq-answer {
             color: var(--text-secondary);
+            font-size: 15px;
         }
 
         footer {
             text-align: center;
             padding: 40px 20px;
             color: var(--text-secondary);
-            border-top: 1px solid #252728;
-            font-size: 14px;
+            border-top: 1px solid #1f242e;
+            font-size: 13px;
         }
     </style>
 </head>
@@ -200,73 +346,153 @@
 
     <div class="container">
         <header>
-            <div class="badge">Limited Early Adopter Phase</div>
-            <h1>Stop Buying Bot Templates.<br>Secure a Piece of the <span>Global AI Infrastructure</span>.</h1>
-            <p class="lead">Omnia is not another simple chatbot. It is a decentralized network of real, performing AI Agents working 24/7 on the blockchain. By securing a limited Slot, you passively share 20% of the long-term global revenue generated by the entire ecosystem.</p>
+            <div class="brand-section">
+                <div class="logo-placeholder">OMNIA <span>NEWS</span></div>
+                <div style="color: var(--text-secondary); font-size: 20px;">×</div>
+                <div class="logo-placeholder" style="letter-spacing: 0;">NOVALUS <span>PRIME</span></div>
+            </div>
+            <div class="badge">Exclusive Pre-Launch Access</div>
+            <h1>Acquire Institutional <span>AI Agent Capacity</span>.<br>Earn Global Infrastructure Yield.</h1>
+            <p class="lead">Omnia deploys an automated network of highly specialized AI Agents on the Mosaic Blockchain. By securing computing slots during this restricted alpha phase, you permanently capture a 20% passive share of all network operational revenues globally.</p>
         </header>
 
+        <!-- Trusted By Context -->
+        <div class="trusted-section">
+            <div class="trusted-title">AI Core Built Upon Models and Methodologies From</div>
+            <div class="trusted-logos">
+                <div>OXFORD UNIVERSITY</div>
+                <div>MIT TECHNOLOGY KERNELS</div>
+                <div>REUTERS INSTITUTE MODELS</div>
+            </div>
+        </div>
+
         <div class="promo-banner">
-            <div class="promo-title">🔥 OFFICIAL PRE-LAUNCH PROMOTION ACTIVE</div>
-            <p>Get a <strong>20% discount</strong> on all infrastructure packages and receive <strong>extra massive credit bonuses</strong> automatically credited to your secure wallet. Limited capacity available before the global pool closes.</p>
+            <div class="promo-title">🔥 PRE-LAUNCH BENEFITS NOW ÉLES</div>
+            <p>All institutional slots include a <strong>20% early-stage discount</strong> plus <strong>unlocked top-tier credit bonuses</strong> credited instantly. Payouts are systematically distributed in stable digital US Dollars (USDC) via smart contracts.</p>
+        </div>
+
+        <!-- The 4 Core Markets Explanation -->
+        <div class="section-header">
+            <h2>One Multi-Industry AI Infrastructure</h2>
+            <p>Omnia's unified infrastructure works 24/7 across four multi-billion dollar international corporate sectors, pooling all operational fees directly into the pool.</p>
+        </div>
+
+        <div class="pillars-grid">
+            <div class="pillar-card">
+                <div class="pillar-icon">📊</div>
+                <div class="pillar-name">Market Research</div>
+                <div class="pillar-desc">Real-time consumer demand analysis for Fortune 500 conglomerates (Coca-Cola, Nike, Samsung).</div>
+            </div>
+            <div class="pillar-card">
+                <div class="pillar-icon">📰</div>
+                <div class="pillar-name">Media Auditing</div>
+                <div class="pillar-desc">Immediate cross-border information verification and compliance tracking for global banks.</div>
+            </div>
+            <div class="pillar-card">
+                <div class="pillar-icon">🛡️</div>
+                <div class="pillar-name">Reputation Tracking</div>
+                <div class="pillar-desc">Continuous multi-language sentiment and narrative tracking for international brands and enterprises.</div>
+            </div>
+            <div class="pillar-card">
+                <div class="pillar-icon">🌍</div>
+                <div class="pillar-name">Geopolitical Monitoring</div>
+                <div class="pillar-desc">Risk assessment and supply chain threat mitigation modeling for logistics and energy cartels.</div>
+            </div>
+        </div>
+
+        <!-- Infrastructure Packages -->
+        <div class="section-header">
+            <h2>Select Your Infrastructure Capacity</h2>
+            <p>Choose your computing weight. Higher slot capacities grant absolute operational priority and prolonged license terms in the automated yield pool.</p>
         </div>
 
         <div class="grid">
             <!-- Package 1 -->
             <div class="card">
                 <div class="card-title">Starter Capacity</div>
-                <div class="price">€100 <span>/ one-time</span></div>
+                <div class="price">€100 <span>/ single allocation</span></div>
                 <ul class="features">
-                    <li><strong>1 Active Slot</strong> in the global pool</li>
-                    <li>1-Year guaranteed operational license</li>
+                    <li><strong>1 Active Computing Slot</strong> in the global pool</li>
+                    <li>1-Year automated ecosystem license</li>
                     <li>+50,000 Extra Pre-Launch Bonus Credits</li>
-                    <li>Distributed yield paid in digital USD (USDC)</li>
+                    <li>Full programmatic reward distribution in USDC</li>
                 </ul>
-                <a href="[https://www.novalusprime.com/Invite/78414052]" class="btn">Secure Your Slot Now</a>
+                <a href="https://www.novalusprime.com/Invite/78414052" class="btn">Secure Your Capacity</a>
             </div>
 
             <!-- Package 2 -->
-            <div class="card">
+            <div class="card" style="border-color: var(--accent-color);">
                 <div class="card-title">Business Capacity</div>
-                <div class="price">€1,500 <span>/ one-time</span></div>
+                <div class="price">€1,500 <span>/ single allocation</span></div>
                 <ul class="features">
-                    <li><strong>20 Active Slots</strong> in the global pool</li>
-                    <li>3-Year guaranteed operational license</li>
+                    <li><strong>20 Active Computing Slots</strong> in the global pool</li>
+                    <li>3-Year automated ecosystem license</li>
                     <li>+50,000 Extra Pre-Launch Bonus Credits</li>
-                    <li>Direct unilevel affiliate rights active</li>
+                    <li>Direct unilevel hálózati distribution rights unlocked</li>
                 </ul>
-                <a href="[https://www.novalusprime.com/Invite/78414052]" class="btn">Secure Your Slot Now</a>
+                <a href="https://www.novalusprime.com/Invite/78414052" class="btn">Secure Your Capacity</a>
             </div>
 
             <!-- Package 3 -->
             <div class="card">
-                <div class="card-title">Enterprise Infrastructure</div>
-                <div class="price">€25,000 <span>/ one-time</span></div>
+                <div class="card-title">Enterprise Scale</div>
+                <div class="price">€25,000 <span>/ single allocation</span></div>
                 <ul class="features">
-                    <li><strong>400 Active Slots</strong> (Maximum Weight)</li>
-                    <li>10-Year maximum operational license</li>
-                    <li>Full ecosystem revenue distribution rights</li>
-                    <li>Top-tier priority ranking in the AI matrix</li>
+                    <li><strong>400 Active Computing Slots</strong> (Maximum Weight)</li>
+                    <li>10-Year institutional ecosystem license</li>
+                    <li>Absolute operational priority in the AI processing matrix</li>
+                    <li>Full multi-industry revenue sharing rights active</li>
                 </ul>
-                <a href="[https://www.novalusprime.com/Invite/78414052]" class="btn">Secure Your Slot Now</a>
+                <a href="https://www.novalusprime.com/Invite/78414052" class="btn">Secure Your Capacity</a>
             </div>
         </div>
 
+        <!-- Ecosystem Roadmap -->
+        <div class="section-header">
+            <h2>Ecosystem Deployment Roadmap</h2>
+            <p>A transparent, milestone-driven layout backed by Novalus Prime's 4-year track record in enterprise blockchain development.</p>
+        </div>
+
+        <div class="roadmap-timeline">
+            <div class="roadmap-step">
+                <div class="step-phase">Phase 1</div>
+                <div class="step-title">Core Infrastructure</div>
+                <div class="step-desc">Deployment of the automated backend and initial multi-language core testing.</div>
+            </div>
+            <div class="roadmap-step">
+                <div class="step-phase">Phase 2</div>
+                <div class="step-title">Omnia News Launch</div>
+                <div class="step-desc">Public interface activation across 20+ global languages with automated narrative tracking.</div>
+            </div>
+            <div class="roadmap-step">
+                <div class="step-phase">Phase 3</div>
+                <div class="step-title">The Agent Economy</div>
+                <div class="step-desc">Activation of the decentralized licensing structure and verified programmatic slot distribution.</div>
+            </div>
+            <div class="roadmap-step">
+                <div class="step-phase">Phase 4</div>
+                <div class="step-title">Institutional Scaling</div>
+                <div class="step-desc">Full integration of Omnia Business and Science modules for enterprise corporate clients.</div>
+            </div>
+        </div>
+
+        <!-- FAQ -->
         <div class="faq">
             <div class="faq-title">Frequently Asked Questions</div>
             
             <div class="faq-item">
-                <div class="faq-question">Do I need technical skills or trading experience to participate?</div>
-                <div class="faq-answer">Absolutely not. The Omnia infrastructure is fully automated. The AI Agents perform complex operations (News bias checking, global media auditing, corporate reputation monitoring) in the background. Your slot represents your computing power contribution, giving you a passive share of the network's volume without manual work.</div>
+                <div class="faq-question">Do I need blockchain, trading, or AI programming skills to participate?</div>
+                <div class="faq-answer">Absolutely not. The Omnia infrastructure is entirely programmatic and autonomous. The AI Agents execute all industry audits, research, and analysis automatically in the background. Your secured computing slot simply represents your proportional infrastructure weight, letting you participate passively without any manual operational requirements.</div>
             </div>
 
             <div class="faq-item">
-                <div class="faq-question">Why is the full public launch scheduled for next September?</div>
-                <div class="faq-answer">Building a true, robust AI Agent infrastructure on the Mosaic blockchain requires rigorous stress-testing and institutional validation. The limited Pre-Launch phase is open right now precisely to allow early contributors to secure the highest margins before the system opens to the general public.</div>
+                <div class="faq-question">Why is the full public commercial launch set for next September?</div>
+                <div class="faq-answer">Deploying true multi-industry AI Agents on the Mosaic blockchain demands intense security, stress-testing, and strict legal compliance frameworks. The restricted Pre-Launch fázis is open specifically to reward early adopters with optimal pricing and high credit allocations before public access.</div>
             </div>
 
             <div class="faq-item">
-                <div class="faq-question">How and when are the rewards distributed?</div>
-                <div class="faq-answer">All rewards are automatically tracked by smart contracts and distributed directly to your secure decentralized wallet in digital US Dollars (USDC), ensuring transparent, regular, and stable payouts.</div>
+                <div class="faq-question">How are the infrastructure rewards calculated and sent?</div>
+                <div class="faq-answer">All data processing and platform fees are automatically aggregated by smart contracts. The resulting pool distributions are sent straight to your independent digital wallet in digital US Dollars (USDC), guaranteeing immutable and auditable passive metrics.</div>
             </div>
         </div>
 
